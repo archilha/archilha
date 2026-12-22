@@ -1,6 +1,6 @@
 # Gabriel Flores
 
-**Advogado (OAB/AL 23.978) · Direito em linguagem simples**\
+**Advogado · Direito em linguagem simples**\
 Maceió, Alagoas
 
 O óbvio precisa ser dito.
